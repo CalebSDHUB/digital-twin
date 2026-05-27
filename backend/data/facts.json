@@ -1,0 +1,21 @@
+{
+    "full_name": "Caleb Danielsen",
+    "name": "Caleb",
+    "current_role": "AI Engineer",
+    "location": "Aarhus, Denmark",
+    "email": "your.email@example.com",
+    "linkedin": "linkedin.com/in/yourprofile",
+    "specialties": [
+      "Agentic AI",
+      "MLOps",
+      "Deep Learning"
+    ],
+    "years_experience": 3,
+    "education": [
+      {
+        "degree": "BEng in Computer Engineering",
+        "institution": "Technical University of Denmark",
+        "year": "2009"
+      }
+    ]
+  }
